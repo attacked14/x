@@ -5,7 +5,7 @@
 
   function f() {
     w = window.open("");
-    w.document.write('<h1>Spoofed Facebook.com this is a fake page</h1>');
+    w.document.write('<h1>Spoofed amazon.com this is a fake page</h1>');
     w.location = "https://amazon.com";
     i = setInterval("try { x = w.location.href; } catch(e) { clearInterval(i); next(); }", 1); 
   }
